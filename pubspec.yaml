@@ -1,0 +1,49 @@
+name: flutter_project
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.3.0
+  fitness: ^1.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 1. Asset declarations for your custom SVG vector icons
+  assets:
+    - assets/icons/dots-vertical-svgrepo-com.svg
+    - assets/icons/left-arrow-backup-2-svgrepo-com.svg
+    - assets/icons/search-svgrepo-com.svg
+    - assets/icons/sliders-simple-svgrepo-com.svg
+    - assets/icons/salad-svgrepo-com.svg
+    - assets/icons/healthy-shakes-svgrepo-com.svg
+    - assets/icons/cake-4-svgrepo-com.svg
+    - assets/icons/pie-chart-svgrepo-com.svg
+    - assets/icons/bread-svgrepo-com.svg
+    - assets/icons/pancakes-dessert-svgrepo-com.svg
+    - assets/icons/sweet-pancake-svgrepo-com.svg
+    - assets/icons/salmon-sushi-svgrepo-com.svg
+  # 2. Custom font family configuration for standard global typography
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
