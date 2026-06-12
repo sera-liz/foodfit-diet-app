@@ -26,7 +26,7 @@ A modern, clean, and highly interactive Flutter application focusing on healthy 
 
 | Home Dashboard | Interactive Selections |
 |---|---|
-| ![](screenshotsviewed.png) | ![](screenshotsclicked.png) |
+| ![](screenshots/screenshotsviewed.png) | ![](screenshots/screenshotsclicked.png) |
 
 ---
 
